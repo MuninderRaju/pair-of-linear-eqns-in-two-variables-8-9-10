@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics Master Solutions - A. Muninder Raju</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f0f4f8; padding: 10px; line-height: 1.8; color: #333; }
+        .container { max-width: 950px; margin: auto; background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); }
+        
+        .header { text-align: center; border-bottom: 4px solid #007bff; margin-bottom: 25px; padding-bottom: 15px; }
+        .btn-toggle { background: linear-gradient(135deg, #28a745, #218838); color: white; border: none; padding: 16px; border-radius: 40px; cursor: pointer; font-size: 18px; font-weight: bold; width: 100%; margin-bottom: 30px; box-shadow: 0 5px 15px rgba(40,167,69,0.3); transition: 0.3s; }
+        
+        .section-header { font-size: 1.5em; color: white; background: #007bff; padding: 12px 20px; border-radius: 10px; margin-top: 40px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); }
+        
+        .q-card { border: 1px solid #ffcccc; margin: 20px 0; border-radius: 12px; overflow: hidden; border-left: 8px solid #d9534f; background: #fff; }
+        .q-header { padding: 18px; cursor: pointer; background: #fff5f5; color: #d9534f; font-weight: bold; font-size: 1.25em; border-bottom: 1px solid #ffebeb; }
+        .ans-body { display: none; padding: 25px; background: #f9fcff; color: blue; font-weight: bold; }
+        
+        .step { display: block; margin-bottom: 12px; padding: 12px; border-left: 4px solid #007bff; background: rgba(0,123,255,0.05); border-radius: 0 8px 8px 0; }
+        
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: white; border: 2px solid #007bff; }
+        th, td { border: 1px solid #007bff; padding: 12px; text-align: center; font-size: 1.1em; }
+        th { background: #e7f3ff; color: #333; }
+
+        .graph-wrap { position: relative; width: 300px; height: 250px; border: 2px solid #333; margin: 30px auto; background: #fff; background-image: linear-gradient(#eee 1px, transparent 1px), linear-gradient(90deg, #eee 1px, transparent 1px); background-size: 25px 25px; }
+        .axis { position: absolute; background: #000; }
+        .axis-x { top: 50%; width: 100%; height: 2px; }
+        .axis-y { left: 50%; height: 100%; width: 2px; }
+        .line-graph { position: absolute; height: 2px; width: 130%; top: 50%; left: -15%; }
+        .eq-label { position: absolute; font-size: 11px; font-weight: bold; padding: 3px; border-radius: 4px; background: rgba(255,255,255,0.9); border: 1px solid #ccc; }
+
+        .footer { margin-top: 60px; text-align: center; padding: 30px; background: #f8f9fa; border-radius: 15px; border-top: 5px solid #007bff; }
+        
+        .lang-te { display: none; }
+        .active .lang-en { display: none; }
+        .active .lang-te { display: block; }
+        
+        strong.q-res { color: #d9534f; }
+        strong.a-res { color: blue; }
+    </style>
+</head>
+<body id="body">
+
+<div class="container">
+    <div class="header">
+        <h2 class="lang-en">Abhyasa Deepika - Comprehensive Mathematics Guide</h2>
+        <h2 class="lang-te">అభ్యాస దీపిక - సమగ్ర గణిత సాధన గైడ్</h2>
+    </div>
+
+    <button class="btn-toggle" onclick="toggleLang()">Switch Language (తెలుగు / English)</button>
+
+    <div class="section-header">
+        <span class="lang-en">8. Solve using Substitution Method</span>
+        <span class="lang-te">8. ప్రతిక్షేపణ పద్ధతి ద్వారా సాధించండి</span>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">i) 3x - 5y = -1 ; x - y = -1</div>
+        <div class="ans-body">
+            <span class="step"><span class="lang-te">సమీకరణం(2) నుండి, x = y - 1 అవుతుంది.</span><span class="lang-en">From eq(2), x = y - 1.</span></span>
+            <span class="step"><span class="lang-te">దీనిని eq(1) లో ప్రతిక్షేపించగా: 3(y - 1) - 5y = -1</span><span class="lang-en">Substitute this in eq(1): 3(y - 1) - 5y = -1</span></span>
+            <span class="step">3y - 3 - 5y = -1  ⇒ -2y = 2  ⇒ y = -1</span>
+            <span class="step"><span class="lang-te">y = -1 ను x = y - 1 లో ఉంచగా: x = -2</span><span class="lang-en">Put y = -1 in x = y - 1: x = -2</span></span>
+            <span class="step">Result: x = -2, y = -1</span>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">ii) x + 2y = -1 ; 2x - 3y = 12</div>
+        <div class="ans-body">
+            <span class="step"><span class="lang-te">eq(1) నుండి x = -1 - 2y.</span><span class="lang-en">From eq(1), x = -1 - 2y.</span></span>
+            <span class="step"><span class="lang-te">దీనిని eq(2) లో ఉంచగా: 2(-1 - 2y) - 3y = 12</span><span class="lang-en">Substitute in eq(2): 2(-1 - 2y) - 3y = 12</span></span>
+            <span class="step">-2 - 4y - 3y = 12  ⇒ -7y = 14  ⇒ y = -2</span>
+            <span class="step">x = -1 - 2(-2) = -1 + 4 = 3</span>
+            <span class="step">Result: x = 3, y = -2</span>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">iii) x + y = 9 ; x - y = 5</div>
+        <div class="ans-body">
+            <span class="step">x = 9 - y</span>
+            <span class="step">(9 - y) - y = 5  ⇒ 9 - 2y = 5  ⇒ -2y = -4  ⇒ y = 2</span>
+            <span class="step">x = 9 - 2 = 7</span>
+            <span class="step">Result: x = 7, y = 2</span>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">iv) 2x + 3y = 9 ; 3x + 4y = 5</div>
+        <div class="ans-body">
+            <span class="step">x = (9 - 3y)/2</span>
+            <span class="step">3[(9 - 3y)/2] + 4y = 5  ⇒ 3(9 - 3y) + 8y = 10</span>
+            <span class="step">27 - 9y + 8y = 10  ⇒ -y = -17  ⇒ y = 17</span>
+            <span class="step">x = (9 - 3*17)/2 = -21</span>
+            <span class="step">Result: x = -21, y = 17</span>
+        </div>
+    </div>
+
+    <div class="section-header">
+        <span class="lang-en">9. Solve using Elimination Method</span>
+        <span class="lang-te">9. చరరాశిని తొలగించే పద్ధతి ద్వారా సాధించండి</span>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">i) 8x + 5y = 9 ; 3x + 2y = 4</div>
+        <div class="ans-body">
+            <span class="step">Eq(1) × 2: 16x + 10y = 18</span>
+            <span class="step">Eq(2) × 5: 15x + 10y = 20</span>
+            <span class="step">Subtracting (2) from (1): x = -2</span>
+            <span class="step">Substitute x = -2 in (2): 3(-2) + 2y = 4  ⇒ y = 5</span>
+            <span class="step">Result: x = -2, y = 5</span>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">ii) 11x - 5y + 61 = 0 ; 3x - 20y - 2 = 0</div>
+        <div class="ans-body">
+            <span class="step">Eq(1) × 4: 44x - 20y = -244</span>
+            <span class="step">Eq(2): 3x - 20y = 2</span>
+            <span class="step">Subtract: 41x = -246  ⇒ x = -6</span>
+            <span class="step">Substitute x: 3(-6) - 20y = 2  ⇒ -18 - 20y = 2  ⇒ y = -1</span>
+            <span class="step">Result: x = -6, y = -1</span>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">iii) 3x + 2y = 14 ; -x + 4y = 7</div>
+        <div class="ans-body">
+            <span class="step">Eq(2) × 3: -3x + 12y = 21</span>
+            <span class="step">Add to Eq(1): 14y = 35  ⇒ y = 2.5</span>
+            <span class="step">Substitute y: -x + 4(2.5) = 7  ⇒ -x + 10 = 7  ⇒ x = 3</span>
+            <span class="step">Result: x = 3, y = 2.5</span>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">iv) x/2 + 2y/3 = -1 ; x - y/3 = 3</div>
+        <div class="ans-body">
+            <span class="step">L1: 3x + 4y = -6 ; L2: 3x - y = 9</span>
+            <span class="step">Subtract: 5y = -15  ⇒ y = -3</span>
+            <span class="step">Substitute y: 3x - (-3) = 9  ⇒ 3x = 6  ⇒ x = 2</span>
+            <span class="step">Result: x = 2, y = -3</span>
+        </div>
+    </div>
+
+    <div class="section-header">
+        <span class="lang-en">10. Solve the following equations Graphically</span>
+        <span class="lang-te">10. కింది సమీకరణాలను గ్రాఫ్ ద్వారా సాధించండి</span>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">i) x - y + 1 = 0 ; 3x + 2y - 12 = 0</div>
+        <div class="ans-body">
+            <div class="lang-te">దశ 1: క్రమయుగ్మాలను కనుగొనుట (Table for x - y = -1):</div>
+            <table><tr><th>x</th><td>0</td><td>1</td><td>-1</td></tr><tr><th>y = x + 1</th><td>1</td><td>2</td><td>0</td></tr><tr><th>(x, y)</th><td>(0,1)</td><td>(1,2)</td><td>(-1,0)</td></tr></table>
+            <div class="lang-te">దశ 2: (Table for 3x + 2y = 12):</div>
+            <table><tr><th>x</th><td>0</td><td>4</td><td>2</td></tr><tr><th>y = (12-3x)/2</th><td>6</td><td>0</td><td>3</td></tr><tr><th>(x, y)</th><td>(0,6)</td><td>(4,0)</td><td>(2,3)</td></tr></table>
+            <div class="lang-te">ఖండన బిందువు (Solution): (2, 3)</div>
+            <div class="graph-wrap">
+                <div class="axis axis-x"></div><div class="axis axis-y"></div>
+                <div class="line-graph" style="background:red; transform:rotate(-45deg)"></div>
+                <div class="eq-label" style="top:5%; right:2%; color:red">x-y+1=0</div>
+                <div class="line-graph" style="background:green; transform:rotate(30deg); top:40%"></div>
+                <div class="eq-label" style="bottom:5%; left:2%; color:green">3x+2y-12=0</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">ii) x - 5y = 6 ; 2x - 10y = 12</div>
+        <div class="ans-body">
+            <div class="lang-te">దశ 1: క్రమయుగ్మాలను కనుగొనుట (Table for x - 5y = 6):</div>
+            <table><tr><th>x</th><td>6</td><td>1</td><td>11</td></tr><tr><th>y = (x-6)/5</th><td>0</td><td>-1</td><td>1</td></tr><tr><th>(x, y)</th><td>(6,0)</td><td>(1,-1)</td><td>(11,1)</td></tr></table>
+            <div class="lang-te">గమనిక: రెండవ సమీకరణం (2x - 10y = 12) కూడా అదే సరళరేఖను సూచిస్తుంది. ఇవి ఏకీభవించే రేఖలు (Coincident Lines). కాబట్టి అనంత సాధనలు ఉంటాయి.</div>
+            <div class="graph-wrap">
+                <div class="axis axis-x"></div><div class="axis axis-y"></div>
+                <div class="line-graph" style="background:red; transform:rotate(10deg); height:4px"></div>
+                <div class="eq-label" style="top:25%; right:5%; color:red">x-5y=6 & 2x-10y=12</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">iii) 3x + y - 5 = 0 ; 2x - y - 5 = 0</div>
+        <div class="ans-body">
+            <div class="lang-te">టేబుల్ 1 (y = 5 - 3x):</div>
+            <table><tr><th>x</th><td>0</td><td>1</td><td>2</td></tr><tr><th>y</th><td>5</td><td>2</td><td>-1</td></tr><tr><th>(x, y)</th><td>(0,5)</td><td>(1,2)</td><td>(2,-1)</td></tr></table>
+            <div class="lang-te">టేబుల్ 2 (y = 2x - 5):</div>
+            <table><tr><th>x</th><td>0</td><td>2</td><td>3</td></tr><tr><th>y</th><td>-5</td><td>-1</td><td>1</td></tr><tr><th>(x, y)</th><td>(0,-5)</td><td>(2,-1)</td><td>(3,1)</td></tr></table>
+            <div class="lang-te">సాధన (Point of Intersection): (2, -1)</div>
+            <div class="graph-wrap">
+                <div class="axis axis-x"></div><div class="axis axis-y"></div>
+                <div class="line-graph" style="background:red; transform:rotate(-65deg)"></div>
+                <div class="eq-label" style="top:5%; right:15%; color:red">3x+y-5=0</div>
+                <div class="line-graph" style="background:green; transform:rotate(45deg); top:60%"></div>
+                <div class="eq-label" style="bottom:5%; right:15%; color:green">2x-y-5=0</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="q-card">
+        <div class="q-header" onclick="toggleAns(this)">iv) 2x + 3y = 9 ; -10x + 6y = -22</div>
+        <div class="ans-body">
+            <div class="lang-te">టేబుల్ 1 (y = (9-2x)/3):</div>
+            <table><tr><th>x</th><td>0</td><td>3</td><td>4.5</td></tr><tr><th>y</th><td>3</td><td>1</td><td>0</td></tr><tr><th>(x, y)</th><td>(0,3)</td><td>(3,1)</td><td>(4.5,0)</td></tr></table>
+            <div class="lang-te">టేబుల్ 2 (y = (10x-22)/6):</div>
+            <table><tr><th>x</th><td>1</td><td>4</td><td>2.2</td></tr><tr><th>y</th><td>-2</td><td>3</td><td>0</td></tr><tr><th>(x, y)</th><td>(1,-2)</td><td>(4,3)</td><td>(2.2,0)</td></tr></table>
+            <div class="lang-te">ఖండన బిందువు సుమారుగా (2.85, 1.1) వద్ద ఉంటుంది.</div>
+            <div class="graph-wrap">
+                <div class="axis axis-x"></div><div class="axis axis-y"></div>
+                <div class="line-graph" style="background:red; transform:rotate(-35deg)"></div>
+                <div class="eq-label" style="top:10%; right:5%; color:red">2x+3y=9</div>
+                <div class="line-graph" style="background:green; transform:rotate(60deg)"></div>
+                <div class="eq-label" style="bottom:10%; right:5%; color:green">-10x+6y=-22</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <strong>A. Muninder Raju</strong>, GHM Chincholi B, Dist: Nirmal, Telangana<br>
+        <strong>Abhyasa Vedika</strong> | Email: muninderadluri@gmail.com
+    </div>
+</div>
+
+<script>
+    function toggleLang() { document.getElementById('body').classList.toggle('active'); }
+    function toggleAns(header) {
+        let body = header.nextElementSibling;
+        body.style.display = (body.style.display === 'block') ? 'none' : 'block';
+    }
+</script>
+</body>
+</html>
